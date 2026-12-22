@@ -1,0 +1,14 @@
+{
+  "raw_rows": 727824,
+  "Bshare_rows_removed": 20652,
+  "pre_BSE_rows_removed": 768,
+  "mapped_duplicate_rows": 6,
+  "combined_code_change_months": 3,
+  "clean_rows": 706401,
+  "missing_returns": 4139,
+  "missing_reason_counts": {
+    "ipo_first_month": 4134,
+    "code_change_segment_return_missing": 3,
+    "unclassified_in_delivery": 2
+  }
+}

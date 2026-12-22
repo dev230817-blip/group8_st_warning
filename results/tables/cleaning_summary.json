@@ -1,0 +1,83 @@
+{
+  "version": "2.0-20261217",
+  "panel_rows": 45321,
+  "companies": 5426,
+  "positives": 841,
+  "positive_rate": 0.018556519052977647,
+  "prediction_universe_rows": 45357,
+  "censored_rows_for_module4": 36,
+  "candidate_features": 256,
+  "selected_features": 97,
+  "feature_decisions": {
+    "training_abs_pearson_gt_0_9": 149,
+    "keep": 97,
+    "training_missing_gt_30_percent": 10
+  },
+  "altman_complete_rows": 44636,
+  "surplus_reserve_imputed_zero_rows": 294,
+  "late_correction_rows": 4697,
+  "late_correction_fraction": 0.10363848988327706,
+  "label_counts_by_split": {
+    "test": {
+      "size": 21681,
+      "sum": 401
+    },
+    "train": {
+      "size": 16961,
+      "sum": 268
+    },
+    "valid": {
+      "size": 6679,
+      "sum": 172
+    }
+  },
+  "monthly": {
+    "raw_rows": 727824,
+    "Bshare_rows_removed": 20652,
+    "pre_BSE_rows_removed": 768,
+    "mapped_duplicate_rows": 6,
+    "combined_code_change_months": 3,
+    "clean_rows": 706401,
+    "missing_returns": 4139,
+    "missing_reason_counts": {
+      "ipo_first_month": 4134,
+      "code_change_segment_return_missing": 3,
+      "unclassified_in_delivery": 2
+    }
+  },
+  "python": "3.13.12",
+  "pandas": "2.3.3",
+  "numpy": "2.5.1",
+  "raw_sha256": {
+    "annual_returns.csv": "040e36b3daa9ed51f7eee566aca49d0816a47f2f66ca253d0d7e174cd96b85f9",
+    "balance_sheet.csv": "25bc34a979843fa3221a515420ad0d88d51f87afbd0a57a1bea537d4674be8cc",
+    "company_info.csv": "8f08a96b5c1e5eca53ea1f406a58ededffb8a01c494c2b63b86072fc77ba6de9",
+    "annual_returns_DES.txt": "fe2cae1fede364a23cf925d759ff32abc80ae7afeb3e4532e3baf786a96a107a",
+    "balance_sheet_DES.txt": "c77ee665cb393fb85f74d1991907249addbbb12835395935d1c34037ebb70ba6",
+    "company_info_DES.txt": "7c06a408aebb5e434d5e88e8c4b1114c756462e26fd37302db6f495c7ad11dad",
+    "fi_cashflow_DES.txt": "8ac4b5d71d8a9172514408c271cf9558971373916547c91a463afa7aeccae285",
+    "fi_growth_DES.txt": "f00fdf12369d266899a205e2d159ca3aa947d18062f56db27586950ff9711cf9",
+    "fi_operating_DES.txt": "6a358a08f98c5866bd446c2fdfc0c7d5e320a5e1cd70855927ae5976022b0597",
+    "fi_profitability_DES.txt": "4647baae36f870ec2c49e39f6c18d81fe839ca3304c1bfbce8170b1861282096",
+    "fi_risk_DES.txt": "f957fb2a1bcd45e3f665cf55d9dec565ee47a6d76beea4506d39d3858d38072b",
+    "fi_solvency_DES.txt": "a41a14a81bf73bfc52dadf882c86ed9cef18508d5bb876a270fb123d46662d5b",
+    "income_statement_DES.txt": "2ff7a356fc5800efc6230dd0107f15bb760178b10e8152fa84340948e1eec542",
+    "monthly_returns_DES.txt": "44d235d2a1b071509a30b5d0c7ac61d179e00350f456b71962316210c7b237b7",
+    "st_records_DES.txt": "0da66f32a271b5b4000e427b003142d9ce6ca4b07e1402b1e6578b886364be92",
+    "fi_cashflow.csv": "f9a73e9a4401abe28dddf8c3a89d3b961c00c30df3be951d2d5467325496b7b5",
+    "fi_growth.csv": "ad43ac2bb5394c86445920a903541820aa66ba63801cfe242f589d0542b7f74d",
+    "fi_operating.csv": "6bf82488b834f301de8579f6b0874b25fb081fdeec7c00007dc78ae2f485d60c",
+    "fi_profitability.csv": "125df7dc09e038b2c13286d099c534526438072fdf6e69949d5f93bb683d611b",
+    "fi_risk.csv": "7d16e98a25c4d6cd33b9255737ba39e826bb7aac2c440b4c534b567cfb693188",
+    "fi_solvency.csv": "dde48f7c29489032fc24008204a59f3de47c358faaa243b3d834dcec5c7d9c80",
+    "income_statement.csv": "e596283dcd10c13850aaaa82e1731f0e33f5d9cce3b40aec74585739ab9b451b",
+    "monthly_returns.csv": "ca39c488e124a78ae20a427eb0f119e4e3a5f0e14f782aac6a8304a27b9083b8",
+    "monthly_returns_2008_2013.csv": "b665cc6750c193495a77152751502a467905d45eee1403ca822eb436d52c4392",
+    "monthly_returns_2013_2019.csv": "0ef530d0ca03603e388f0516032540d1ea251c5be9e31df05f9560c58bcbd9b6",
+    "monthly_returns_2013_2025.csv": "3e6e15cb608c1097ff0a8396e6b244b2b6fb9cec8d05b5015993e9c02be52e3e",
+    "README.md": "cf42064207694597b84c1965d486461c7910b4bb88ed0575cde9e37b557ef762",
+    "st_records.csv": "5befbecb2953b0f59b247e0b0a50eb3be88722c3b5814d2ff3587f079844a1de"
+  },
+  "panel_sha256": "327b6e6164bd7637a04cf678720622b839158bd2eb5623d7f97e6a56d5523c67",
+  "configuration_sha256": "956edf2666986cd369b13a1037767105e4228cc7128cf4fcd5cf5d88a537a19d"
+}

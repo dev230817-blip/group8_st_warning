@@ -1,0 +1,67 @@
+{
+  "ipo": {
+    "Source1_2010_2023": 9760,
+    "listed_at_prediction": 433,
+    "listed_and_Ashare": 433,
+    "listed_and_all_three_tables": 0,
+    "listed_Ashare_and_all_three_tables": 0,
+    "listed_Ashare_and_all_raw_fields_complete": 0
+  },
+  "ipo_main_decision": "Source0_only",
+  "industry": {
+    "rows_comparable": 61234,
+    "J_disagreement_rows": 267,
+    "J_disagreement_companies": 40,
+    "relevant_Source0_J_disagreement_rows": 250,
+    "relevant_Source0_J_disagreement_companies": 39,
+    "both_annual_fields_missing": 10
+  },
+  "holiday_new_warning_count": 0,
+  "holiday_all_transition_count": 3,
+  "raw_corrections": [
+    {
+      "table": "balance_sheet",
+      "raw_company_year_rows_2010_2023": 51389,
+      "has_correction_date": 8988,
+      "correction_on_or_after_prediction": 4832,
+      "fraction_of_raw_rows": 0.09402790480453015
+    },
+    {
+      "table": "income_statement",
+      "raw_company_year_rows_2010_2023": 51391,
+      "has_correction_date": 10363,
+      "correction_on_or_after_prediction": 3985,
+      "fraction_of_raw_rows": 0.07754276040551848
+    }
+  ],
+  "mapped_financial_duplicates": [
+    {
+      "table": "fi_profitability",
+      "mapped_duplicate_company_year_rows": 140
+    },
+    {
+      "table": "fi_solvency",
+      "mapped_duplicate_company_year_rows": 140
+    },
+    {
+      "table": "fi_operating",
+      "mapped_duplicate_company_year_rows": 140
+    },
+    {
+      "table": "fi_cashflow",
+      "mapped_duplicate_company_year_rows": 140
+    },
+    {
+      "table": "fi_growth",
+      "mapped_duplicate_company_year_rows": 140
+    },
+    {
+      "table": "fi_risk",
+      "mapped_duplicate_company_year_rows": 140
+    }
+  ],
+  "mapped_month_duplicate_rows": 8,
+  "mapped_month_duplicate_groups": 4,
+  "identity_mapping_edges": 257,
+  "unique_canonical_entities": 6041
+}

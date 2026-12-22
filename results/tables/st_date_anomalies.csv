@@ -1,0 +1,4 @@
+﻿Stkcd,Stknmebc,Stknmeac,Chgtype,Annoudt,Execudt,Chgreas,Chgrsdis,source_Stkcd,ann_date,effective_date,from_state,to_state,new_warning,announcement_after_effective,code_change_exit,crosses_May_boundary
+001914,中航善达,中航善达,AX,2019-12-16,2019-12-13,34,其他被终止上市的情形,000043,2019-12-16,2019-12-13,A,X,False,True,True,False
+600593,大连圣亚,*ST 圣亚,AD,2021-07-31,2021-07-22,06,经营受损,600593,2021-07-31,2021-07-22,A,D,True,True,False,False
+600751,SST 天海,S 天海,BA,2013-04-22,2013-04-19,09,恢复上级状态,600751,2013-04-22,2013-04-19,B,A,False,True,False,False

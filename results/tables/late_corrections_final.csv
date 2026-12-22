@@ -1,0 +1,7 @@
+﻿population,table,population_rows,matched_rows,late_correction_rows,fraction_of_population,fraction_of_matched
+prediction_eligible_universe,balance_sheet,45357,45357,4206,0.0927310007276,0.0927310007276
+prediction_eligible_universe,income_statement,45357,45357,3390,0.0747403928831,0.0747403928831
+prediction_eligible_universe,either_bs_or_income,45357,45357,4697,0.103556231673,
+labeled_panel,balance_sheet,45321,45321,4206,0.0928046600913,0.0928046600913
+labeled_panel,income_statement,45321,45321,3390,0.0747997616999,0.0747997616999
+labeled_panel,either_bs_or_income,45321,45321,4697,0.103638489883,

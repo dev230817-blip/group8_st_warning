@@ -1,0 +1,8 @@
+{
+  "accounting_unit": "CNY (local CSMAR verification 2026-12-17)",
+  "marketcap_unit_original": "thousand_CNY (delivered DES)",
+  "multiplier": 1000,
+  "working_capital_FS_to_FI_median_ratio": 1.0,
+  "working_capital_FS_to_FI_comparable_rows": 47244,
+  "working_capital_ratio_within_1percent_of_one": 1.0
+}

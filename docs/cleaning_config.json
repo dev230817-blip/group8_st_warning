@@ -1,0 +1,20 @@
+{
+  "version": "2.0-20261217",
+  "feature_year_start": 2010,
+  "feature_year_end": 2023,
+  "train_end": 2016,
+  "validation_end": 2018,
+  "report_source": "0",
+  "missing_rate_threshold": 0.30,
+  "absolute_pearson_threshold": 0.90,
+  "winsor_lower_quantile": 0.01,
+  "winsor_upper_quantile": 0.99,
+  "prediction_month_day": "05-01",
+  "event_coverage_end": "2025-12-31",
+  "bse_first_trading_date": "2021-11-15",
+  "market_value_raw_unit": "thousand_CNY",
+  "accounting_raw_unit": "CNY",
+  "market_value_to_accounting_multiplier": 1000,
+  "snapshot_policy": "Use delivered CSMAR snapshot. No historical as-reported reconstruction. Flag and quantify later corrections.",
+  "feature_priority": ["F050201B", "F011201A", "F010101A", "F061701B", "F050501B", "F080101A", "F040101B", "F070101B"]
+}

@@ -1,0 +1,21 @@
+# Python 缓存与虚拟环境
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# 系统与编辑器文件
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# CSMAR 原始数据体积较大（约 612 MB）且属校内授权数据库，不纳入 Git 托管
+# 保留 data/raw/README.md 与 data/raw/docs/ 字段说明
+data/raw/*.csv
+data/raw/*.zip
+
+# 含本地接收路径与个人记录，不纳入 Git 托管
+data/接收核验_20261217.json
